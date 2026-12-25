@@ -1,12 +1,24 @@
-#include "include/math/Math.h"
 #include "include/display/Display.h"
+#include "include/math/Math.h"
+#include <exception>
 #include <iostream>
 
 int main()
 {
-    double res = Math::eval("15/16");
-    std::string formatted = Display::formatNum(res);
+    std::string input;
 
-  std::cout << formatted;
+    std::getline(std::cin, input);
+    try
+    {
+        double res = Math::eval(input);
+        std::string formatted = Display::formatNum(res);
+
+        std::cout << formatted;
+    }
+    catch (const std::exception& e)
+    {
+        std::cerr << "Error: " << e.what() << '\n';
+        return 1;
+    }
     return 0;
 }
