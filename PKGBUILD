@@ -1,7 +1,7 @@
 # Maintainer: Kartofi <anatoli7707@gmail.com>
 
 pkgname=roxy
-pkgver=0.1.0.r2.gc29d2ed
+pkgver=0.1.1
 pkgrel=1
 pkgdesc="Simple command-line calculator"
 arch=('x86_64')

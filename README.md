@@ -17,7 +17,7 @@ cmake --build build
 ./build/Roxy
 ```
 
-Type an expression and press Enter:
+Type an expression and press Enter to evaluate. Backspace deletes a character, and Esc quits.
 
 ```
 2+3*4
